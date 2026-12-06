@@ -1,0 +1,16 @@
+{
+  "camera_index": 0,
+  "baudrate": 115200,
+  "stable_frames": 2,
+  "min_palm_ratio": 0.055,
+  "grace_hold_sec": 0.25,
+  "heartbeat_sec": 1.0,
+  "enable_gesture_commands": true,
+  "default_mode": "COUNT",
+  "default_brightness": 255,
+  "hud": {
+    "show_fps": true,
+    "show_skeleton": true,
+    "show_debug": false
+  }
+}
